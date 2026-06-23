@@ -1,0 +1,53 @@
+{
+  "$GMProject":"v1",
+  "%Name":"Caio Clicker",
+  "AudioGroups":[
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+  "configs":{
+    "children":[],
+    "name":"Default",
+  },
+  "defaultScriptType":1,
+  "Folders":[
+    {"$GMFolder":"","%Name":"Botao","folderPath":"folders/Botao.yy","name":"Botao","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Clicker","folderPath":"folders/Clicker.yy","name":"Clicker","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Itens","folderPath":"folders/Itens.yy","name":"Itens","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
+  ],
+  "ForcedPrefabProjectReferences":[],
+  "IncludedFiles":[],
+  "isEcma":false,
+  "LibraryEmitters":[],
+  "MetaData":{
+    "IDEVersion":"2026.0.0.16",
+  },
+  "name":"Caio Clicker",
+  "resources":[
+    {"id":{"name":"caioFont","path":"fonts/caioFont/caioFont.yy",},},
+    {"id":{"name":"caioFontFlutuante","path":"fonts/caioFontFlutuante/caioFontFlutuante.yy",},},
+    {"id":{"name":"caioFontTitulo","path":"fonts/caioFontTitulo/caioFontTitulo.yy",},},
+    {"id":{"name":"oBotaoItem","path":"objects/oBotaoItem/oBotaoItem.yy",},},
+    {"id":{"name":"oBotaoUpg","path":"objects/oBotaoUpg/oBotaoUpg.yy",},},
+    {"id":{"name":"oClicker","path":"objects/oClicker/oClicker.yy",},},
+    {"id":{"name":"oGameControl","path":"objects/oGameControl/oGameControl.yy",},},
+    {"id":{"name":"oLoja","path":"objects/oLoja/oLoja.yy",},},
+    {"id":{"name":"oTextoFlutuante","path":"objects/oTextoFlutuante/oTextoFlutuante.yy",},},
+    {"id":{"name":"Game","path":"rooms/Game/Game.yy",},},
+    {"id":{"name":"RoomUI","path":"roomui/RoomUI/RoomUI.yy",},},
+    {"id":{"name":"Achievements","path":"scripts/Achievements/Achievements.yy",},},
+    {"id":{"name":"Itens","path":"scripts/Itens/Itens.yy",},},
+    {"id":{"name":"Upgrades","path":"scripts/Upgrades/Upgrades.yy",},},
+    {"id":{"name":"sBotaoUI","path":"sprites/sBotaoUI/sBotaoUI.yy",},},
+    {"id":{"name":"sClicker","path":"sprites/sClicker/sClicker.yy",},},
+  ],
+  "resourceType":"GMProject",
+  "resourceVersion":"2.0",
+  "RoomOrderNodes":[
+    {"roomId":{"name":"Game","path":"rooms/Game/Game.yy",},},
+  ],
+  "templateType":"game",
+  "TextureGroups":[
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
+}

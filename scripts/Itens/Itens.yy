@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Itens",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Itens",
+  "parent":{
+    "name":"Itens",
+    "path":"folders/Itens.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
