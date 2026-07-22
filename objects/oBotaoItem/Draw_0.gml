@@ -1,9 +1,13 @@
 draw_self();
+draw_set_font(caioFont);
+draw_set_colour(c_white);
+draw_set_alpha(image_alpha);
+
 if(meuItem != noone){
-    draw_set_font(caioFont);
-    draw_set_colour(c_white);
+    var nome     = draw_text(x + 10, y, $"{meuItem.nome} ({string(meuItem.count)})\n${string(floor(meuItem.preco))}");
+    var padding = 21;
     
-    draw_text(x + 10, y + 10, meuItem.nome + "(x" + string(meuItem.count) + ")")
+    var nomeLarg = string_width(nome);
     
-    draw_text(x + sprite_width - 100, y + 10, "$" + string(floor(meuItem.preco)));
+    image_xscale = nomeLarg / padding;
 }

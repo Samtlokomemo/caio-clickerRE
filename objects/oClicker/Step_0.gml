@@ -4,7 +4,7 @@ if image_xscale != tamanhoBase{
 }
 if position_meeting(mouse_x, mouse_y, id) and mouse_check_button_pressed(mb_left){
     global.caios += global.clickPower;
-    global.totalCaios += 1;
+    global.totalCaios += global.caios;
     checkAchievement();
     instance_create_layer(mouse_x, mouse_y, layer, oTextoFlutuante);
     image_xscale = lerp(image_xscale, tamanhoMax, tamanhoCrescimento);

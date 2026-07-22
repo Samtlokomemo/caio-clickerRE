@@ -1,1 +1,1 @@
-meuItem = noone;
+alpha = 0
