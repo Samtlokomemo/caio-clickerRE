@@ -1,4 +1,4 @@
-if(global.caios >= item.preco){
+if(100 >= item.preco){
     image_alpha = 1;
     if position_meeting(mouse_x, mouse_y, id){
     image_xscale = 1.1;

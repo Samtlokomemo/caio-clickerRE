@@ -7,12 +7,8 @@ function Item(_nome, _aditivo, _preco, _desc) constructor {
     costMultiplier = 1.15;
 
     static Compra = function(){
-        if(global.caios >= preco){
-            global.caios -= preco;
-            count += 1;
-            preco *= costMultiplier;
-            global.cps += aditivo;
-        }
+        count += 1;
+        preco *= costMultiplier;
     }
 }
 

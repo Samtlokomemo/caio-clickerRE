@@ -1,3 +1,5 @@
+var _caios = 0;
+
 global.achievements =  [
     {
         id: "clicador",

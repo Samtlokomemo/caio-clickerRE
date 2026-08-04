@@ -6,7 +6,7 @@ draw_set_alpha(image_alpha);
 
 switch (tipoItem) {
 	case "Item":
-        texto = $"{item.nome} ({item.count}) | Preço: {item.preco}";
+        texto = $"upgradelegal1";
         break;
     case "Upgrade":
         texto = string_char_at(item.nome, 0);
