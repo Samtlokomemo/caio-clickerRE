@@ -2,13 +2,14 @@ function Item(_nome, _aditivo, _preco, _desc) constructor {
     nome = _nome;
     aditivo = _aditivo;
     preco = _preco;
+    precoBase = _preco;
     desc = _desc;
     count = 0;
     costMultiplier = 1.15;
 
     static Compra = function(){
         count += 1;
-        preco *= costMultiplier;
+        preco = precoBase * (power(costMultiplier, count));
     }
 }
 

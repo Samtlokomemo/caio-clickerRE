@@ -11,3 +11,5 @@ if(meuItem != noone){
     
     image_xscale = nomeLarg / padding;
 }
+
+draw_set_alpha(1);

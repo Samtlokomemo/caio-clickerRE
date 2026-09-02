@@ -1,10 +1,12 @@
 var _caios = 0;
 
+
 global.achievements =  [
     {
         id: "clicador",
         descricao: "clique no botão do caio 5 vezes",
-        condicao: function() { return global.totalCaios >= 5 },
+        condicao: function() { global.eventos.addListener(EVENT.buttonClick, [])
+ },
         ganho: false,
         bonus: function() { global.cps += .1 }
     }  
