@@ -20,22 +20,3 @@ if position_meeting(mouse_x, mouse_y, id){
     draw_set_colour(c_white);
     draw_text(mouse_x + 5, mouse_y, tooltip)
 }
-
-/*
-switch (tipoItem) {
-	case "Item":
-        texto = $"upgradelegal1";
-        break;
-    case "Upgrade":
-        texto = string_char_at(item.nome, 0);
-        break;
-    default:
-        texto = "ITEM 67";
-        break;
-}
-
-draw_text(x, y, texto);
-draw_set_alpha(1);
-
-
-*/

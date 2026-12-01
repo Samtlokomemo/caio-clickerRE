@@ -44,8 +44,8 @@
   },
   "origin":0,
   "parent":{
-    "name":"Loja",
-    "path":"folders/Loja.yy",
+    "name":"UI",
+    "path":"folders/UI.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

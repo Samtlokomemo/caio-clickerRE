@@ -14,10 +14,12 @@ function sumClicks(_clickPower){
 global.eventos.addListener(EVENT.buttonClick, method(id, sumClicks));
 
 function onBuyItem(_currency){
-    caios -= _currency.preco;
-    cps += _currency.aditivo;
-    
-    isDirty = true;
+    if(caios >= _currency.preco){
+        _currency.Compra();
+        caios -= _currency.preco;
+        cps += _currency.aditivo;
+        isDirty = true;
+    }
 }
 global.eventos.addListener(EVENT.itemBuy, method(id, onBuyItem));
 

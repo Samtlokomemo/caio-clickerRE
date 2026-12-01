@@ -8,8 +8,8 @@
   "name":"oLojaUpg",
   "overriddenProperties":[],
   "parent":{
-    "name":"Loja",
-    "path":"folders/Loja.yy",
+    "name":"UI",
+    "path":"folders/UI.yy",
   },
   "parentObjectId":null,
   "persistent":false,
